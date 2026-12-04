@@ -45,17 +45,20 @@ h1 {
   font-size: 1.5rem;
 }
 
-.Monumental {
-  width: 100px;
+<img
+  src="https://media.prod.tur.com/products/212323a3-a978-4088-8e28-2cbcdd50c109_desktop.webp"
+  alt="Monumental"
+/> {
+  width: 10px;
   height: auto;
 }
 
-
-
-
-
-
-
+.imagen-igual {
+width: 300px;
+height: 200px;
+object-fit: cover;
+object-position: center;
+}
 
 
 
