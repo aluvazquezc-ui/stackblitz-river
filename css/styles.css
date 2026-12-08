@@ -1,7 +1,7 @@
 /* Proyecto de River Plate ❤️🤍 */
 
 body {
-  background-color: white;
+  background-color: rgb(190, 64, 64);
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
@@ -10,7 +10,7 @@ body {
 
 header {
   background-color: red;
-  color: white;
+  color: rgb(192, 81, 81);
   padding: 20px;
   border-bottom: 5px solid black;
 }
@@ -25,11 +25,12 @@ h2 {
   font-size: 28px;
 }
 
-p {
-  font-size: 18px;
-  color: black;
+p{
+  font-family: Arial, Helvetica, sans-serif;/*establece la forma de letra*/
+font-size: 20px;/*cambia el tamaño de la letra*/
+line-height: 35px;/*cambia el alto de la linea*/
+text-align: justify;/*alinea al ancho de la pagina*/
 }
-
 main {
   padding: 20px;
 }
@@ -64,7 +65,21 @@ button:hover {
 
 footer {
   background-color: red;
-  color: white;
+  color: rgb(196, 75, 75);
   padding: 15px;
   margin-top: 30px;
+}
+
+button {
+  background-color: red;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+button:hover {
+  background-color: darkred;
 }
