@@ -7,13 +7,23 @@ body {
   padding: 0;
   text-align: center;
 }
-
+/*inicio del header*/
 header {
-  background-color: red;
-  color: rgb(192, 81, 81);
-  padding: 20px;
-  border-bottom: 5px solid black;
+  background-color: black;
 }
+#logos {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+#copa img {
+  width: 100px;
+}
+#fifa img {
+  width: 191px;
+}
+/*fin del header*/
 
 h1 {
   font-size: 35px;
